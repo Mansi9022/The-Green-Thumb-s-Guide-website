@@ -1,0 +1,356 @@
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+    background-color: #f9fafb;
+    color: #333;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+}
+
+.header {
+    text-align: center;
+    padding: 40px 20px;
+    background-color: #e0f2f1;
+    border-bottom: 2px solid #b2dfdb;
+}
+
+h1 {
+    font-size: 2.5em;
+    color: #00796b;
+    margin-bottom: 10px;
+}
+
+.container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 0 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+nav {
+    margin-top: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #00796b;
+    font-weight: 600;
+    margin: 0 15px;
+    padding-bottom: 5px;
+    border-bottom: 2px solid transparent;
+    transition: border-bottom 0.3s ease;
+}
+
+nav a:hover {
+    border-bottom: 2px solid #00796b;
+}
+
+.container h2 {
+    font-size: 2em;
+    color: #004d40;
+     margin-bottom: 20px;
+    border-bottom: 2px solid #b2dfdb;
+    padding-bottom: 10px;
+}
+
+.container ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.container li {
+    margin-bottom: 10px;
+}
+
+.container a {
+    color: #00796b;
+    text-decoration: none;
+}
+
+.container a:hover {
+    text-decoration:underline;
+}
+
+/* Plant Card Styling */
+.plant-card {
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    padding: 25px;
+    display: flex;
+    align-items: center;
+    transition: transform 0.3s ease;
+}
+
+.plant-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+}
+
+.plant-image-container {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    overflow: hidden;
+    margin-right: 30px;
+    flex-shrink: 0;
+}
+
+.plant-image-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.plant-info {
+    flex-grow: 1;
+}
+
+.plant-info h2 {
+    font-size: 1.8em;
+    color: #004d40;
+    margin-top: 0;
+    margin-bottom: 5px;
+}
+
+.scientific-name {
+    font-style: italic;
+    color: #757575;
+    margin-bottom: 15px;
+}
+
+.care-instructions h3 {
+    font-size: 1.2em;
+    color: #4db6ac;
+    border-bottom: 1px solid #b2dfdb;
+    padding-bottom: 5px;
+    margin-bottom: 10px;
+}
+
+.care-instructions ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.care-instructions li {
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+}
+
+.care-icon {
+    font-size: 1.5em;
+    margin-right: 10px;
+}
+
+/* Footer Styling */
+.footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #e0f2f1;
+    border-top: 2px solid #b2dfdb;
+    margin-top: 40px;
+    font-size: 0.9em;
+    color:#757575;
+}
+
+
+/* Contact Form */
+.contact-form {
+    max-width: 600px;
+    margin: 0 auto;
+   background: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.contact-form label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.contact-form input[type="text"],
+.contact-form input[type="email"],
+.contact-form textarea {
+    width: calc(100% - 20px); /* Account for padding */
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 1em;
+}
+.info-card h3{
+    color: #4db6ac;
+    border-bottom: 1px solid #b2dfdb;
+}
+.contact-form textarea {
+    resize: vertical;
+}
+.contact-form button {
+    width: 100%;
+    padding: 12px;
+    font-size: 1.1em;
+    border: none;
+    cursor: pointer;
+    color: #007bff;
+    background-color: #00796b;
+}
+
+.info-card .btn{
+    padding: 4px 4px;
+    background: #00796b;
+    color: #fff;
+    border-radius: 4px;
+    transition: all 0.3s;
+}
+.info-card  .btn:hover{
+    background-color: #3fada4;
+}
+/* index page */
+
+/* Homepage card links */
+.plant-card {
+    text-decoration: none; /* Remove underline from link */
+    color: inherit;
+    /* Existing .plant-card styles go here */
+}
+
+/* Plant Detail Page  */
+.plant-detail {
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    padding: 40px;
+    margin-top: 30px;
+}
+
+.plant-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.plant-detail-img {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-right: 40px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.plant-detail h2 {
+    font-size: 2.5em;
+    margin-bottom: 5px;
+    color: #004d40;
+}
+
+.summary {
+    font-style: italic;
+    color: #757575;
+    line-height: 1.8;
+}
+
+.care-section h3, .troubleshooting-section h3 {
+    font-size: 1.8em;
+    color: #00796b;
+    border-bottom: 2px solid #b2dfdb;
+    padding-bottom: 10px;
+    margin-top: 30px;
+}
+
+.care-item h4 {
+    display: flex;
+    align-items: center;
+    font-size: 1.3em;
+    color: #4db6ac;
+    margin-top: 20px;
+    margin-bottom: 5px;
+}
+
+.care-item p {
+    margin-left: 30px; /* Indent the paragraphs for readability */
+}
+
+.troubleshooting-section ul {
+    list-style-type: '🌱 '; 
+    padding-left:20px;
+}
+
+/* about page */
+
+.about-section {
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    padding: 30px;
+    margin-bottom: 30px;
+}
+
+.about-section h2 {
+    font-size: 1.8em;
+    color: #004d40;
+    margin-top: 0;
+    border-bottom: 2px solid #b2dfdb;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+/* Resources page */
+
+.container h2 {
+    font-size: 2em;
+    color: #004d40;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #b2dfdb;
+    padding-bottom: 10px;
+}
+
+.container p {
+    font-style: italic;
+    color: #757575;
+    margin-bottom: 30px;
+}
+
+.resource-group {
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    padding: 30px;
+    margin-bottom: 30px;
+}
+
+.resource-group h3 {
+    font-size: 1.5em;
+    color: #00796b;
+    margin-top: 0;
+    margin-bottom: 15px;
+    border-bottom: 1px solid #e0f2f1;
+    padding-bottom: 10px;
+}
+
+.resource-group ul {
+    list-style: none;
+    padding: 0;
+}
+
+.resource-group li {
+    margin-bottom: 15px;
+}
+
+.resource-link {
+    display: block; 
+    text-decoration: none;
+    color: #333;
+    padding: 10px;
+    border-radius: 8px;
+    transition: background-color 0.3s ease;
+}
+
+.resource-link:hover {
+    background-color: #f0f4f3;
+}
+
